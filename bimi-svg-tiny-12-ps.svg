@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<svg width="71.386055mm" height="71.386063mm" viewBox="0 0 71.386055 71.386063" version="1.2" xml:space="preserve" baseProfile="tiny-ps" xmlns="http://www.w3.org/2000/svg">
+  <title>bimi-svg-tiny-12-ps</title>
+  <defs id="defs1"/>
+  <g id="layer1" transform="translate(129.93996,-43.474398)">
+    <rect id="rect1" width="71.386063" height="71.386063" x="-129.93996" y="43.474392" fill="#ffffff" fill-opacity="0" stroke="none" stroke-width="0.214158" stroke-linejoin="round" stroke-miterlimit="10" stroke-dashoffset="6.23622"/>
+    <g id="g3" transform="matrix(0.76859596,0,0,0.76859596,-202.65152,-81.405072)">
+      <path d="m 141.04243,191.34038 -22.54901,22.54953 22.54901,22.54901 22.54953,-22.54901 z" id="path1" fill="#f3b765" fill-opacity="1" stroke="#18542a" stroke-width="4.57556px" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+      <path d="m 141.04243,191.34038 22.54953,22.54953 6.57686,-6.57738 a 2.0675806,2.0675806 0 0 0 0.60048,-1.45882 v -17.58704 a 4.0979848,4.0979848 0 0 0 -4.10363,-4.1181 h -17.57309 a 2.0675806,2.0675806 0 0 0 -1.4583,0.60048 z" id="path2" fill="#ffc926" fill-opacity="1" stroke="#18542a" stroke-width="4.57556px" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+      <path d="m 115.41919,184.14857 a 4.0979848,4.0979848 0 0 0 -4.10363,4.1181 v 17.58704 a 2.0675806,2.0675806 0 0 0 0.60048,1.45882 l 6.57738,6.57738 22.54901,-22.54953 -6.59133,-6.59133 a 2.0675806,2.0675806 0 0 0 -1.45882,-0.60048 z" id="path3" fill="#f3e8cc" fill-opacity="1" stroke="#18542a" stroke-width="4.57556px" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+    </g>
+  </g>
+</svg>
